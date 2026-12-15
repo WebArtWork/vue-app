@@ -37,7 +37,7 @@
 		"@unhead/vue": "3.5.5",
 		"@wawjs/css-prime-themes": "1.1.1",
 		"@wawjs/vue-core": "3.0.0",
-		"@wawjs/vue-prime": "4.5.5",
+		"@wawjs/vue-prime": "3.0.0",
 		"@wawjs/vue-translate": "3.0.0",
 		"vue": "3.5.47",
 		"vue-router": "5.7.1"
