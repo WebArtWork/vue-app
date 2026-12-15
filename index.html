@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-startup-language="en">
+	<head>
+		<meta charset="utf-8" />
+		<!-- Cascade layers in this order before any stylesheet: Tailwind preflight (base) must not override the
+			vue-prime theme (layer primevue, set in app.config.ts), and Tailwind utilities still win over both. -->
+		<style>
+			@layer theme, base, primevue, components, utilities;
+		</style>
+		<!-- themeModeScript() of @wawjs/vue-core: the saved light or dark mode before first paint. -->
+		<script>
+			try{var m=localStorage.getItem('theme.mode');document.documentElement.setAttribute('data-mode',m==='dark'||m==='light'?m:'light')}catch(e){document.documentElement.setAttribute('data-mode','light')}
+		</script>
+		<!-- startupScript() of @wawjs/vue-core: cover the page when the saved language differs from English. -->
+		<script>
+			(function(){var r=document.documentElement,s=r.getAttribute('data-startup')==='always';if(!s){try{var l=localStorage.getItem('waStoretranslate.language'),b=r.getAttribute('data-startup-language');s=!!l&&!!b&&l!==b}catch(e){}}if(s){r.classList.add('wstartup-pending');setTimeout(function(){r.classList.remove('wstartup-pending')},15000)}})();
+		</script>
+		<meta name="theme-color" content="#f3f4f7" />
+		<link rel="icon" type="image/png" href="/favicon.png" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+			rel="stylesheet"
+		/>
+	</head>
+	<body>
+		<div id="wstartup" class="wstartup" role="status" aria-live="polite">
+			<div class="wstartup__content">
+				<div class="wstartup__halo">
+					<img class="wstartup__logo" src="/logo.png" alt="" width="128" height="128" />
+				</div>
+				<span class="wstartup__label">Loading</span>
+			</div>
+		</div>
+		<div id="app"></div>
+		<script type="module" src="/src/main.ts"></script>
+	</body>
+</html>
