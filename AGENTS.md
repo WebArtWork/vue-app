@@ -23,7 +23,7 @@ Stack: Vue 3 (`<script setup lang="ts">`), Vite, Vue Router, vite-ssg with `@unh
   the published version. Never commit a preview URL. Say in that pull request that the change was checked here.
 - `tools/package-versions.mjs` writes the installed versions to `src/data/packages/versions.json` before `start` and
   `build`; the home page shows them. Commit the file when versions change.
-- The Prime page runs `@wawjs/vue-prime` 4.5.5 until 3.0.0 is released; then install 3.0.0 and update its note.
+- The Prime page runs `@wawjs/vue-prime` 3.0.0, the first release whose major follows Vue.
 
 ## How pre-rendering works
 

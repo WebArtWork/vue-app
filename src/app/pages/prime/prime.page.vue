@@ -72,11 +72,7 @@ import DataTable from '@wawjs/vue-prime/datatable';
 	<div class="grid gap-6">
 		<PageHeader :pkg="pkg" :description="t(pkg.description)" />
 		<p class="m-0 max-w-3xl text-sm">
-			{{
-				t(
-					'This page uses the Aura theme, light and dark like the site. Until 3.0.0 is published it runs the latest published version.',
-				)
-			}}
+			{{ t('This page uses the Aura theme, light and dark like the site.') }}
 		</p>
 		<!-- The theme gives toasts 25rem; on phones they keep 1rem from each edge. -->
 		<Toast position="bottom-center" class="w-[min(25rem,calc(100vw-2rem))]" />

@@ -57,7 +57,7 @@
 	"Demos of every @wawjs Vue package": "Демонстрації кожного пакета @wawjs для Vue",
 	"Every @wawjs/vue-* package with a live demo: what a Vue 3 app gets from npm.": "Кожен пакет @wawjs/vue-* з живою демонстрацією: що застосунок на Vue 3 отримує з npm.",
 	"Every @wawjs/vue-* package with a live demo. This site is built from the published versions and pre-rendered, so it shows what a Vue 3 app gets from npm.": "Кожен пакет @wawjs/vue-* з живою демонстрацією. Сайт зібрано з опублікованих версій і попередньо згенеровано, тож він показує, що застосунок на Vue 3 отримує з npm.",
-	"This page uses the Aura theme, light and dark like the site. Until 3.0.0 is published it runs the latest published version.": "Ця сторінка використовує тему Aura, світлу і темну, як увесь сайт. Доки 3.0.0 не опубліковано, вона працює на останній опублікованій версії.",
+	"This page uses the Aura theme, light and dark like the site.": "Ця сторінка використовує тему Aura, світлу й темну, як і сайт.",
 	"Text input, select, checkbox and button with a toast message.": "Текстове поле, список вибору, прапорець і кнопка зі спливним повідомленням.",
 	"Translates its text where a script is not handy.": "Перекладає свій текст там, де скрипт незручний.",
 	"Plugin": "Плагін"
